@@ -1,0 +1,24 @@
+# Datos pesados (viven en el Volume de Databricks, ver README)
+*.csv
+*.parquet
+renta_ine.json
+
+# Credenciales y configuración local
+.env
+.env.*
+*.pem
+*.key
+.databrickscfg
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.~lock.*#
